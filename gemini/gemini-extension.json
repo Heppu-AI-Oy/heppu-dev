@@ -1,0 +1,9 @@
+{
+  "name": "heppu-voice",
+  "version": "1.0.0",
+  "mcpServers": {
+    "heppu": {
+      "httpUrl": "https://mcp.heppu.dev/mcp"
+    }
+  }
+}

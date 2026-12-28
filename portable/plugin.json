@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "heppu-voice",
+  "version": "1.0.0",
+  "description": "Draft EU voice agents, check missing fields and review browser test timings in Heppu.",
+  "homepage": "https://studio.heppu.dev/connectors",
+  "author": {
+    "name": "Heppu.dev",
+    "email": "hello@heppu.dev",
+    "url": "https://studio.heppu.dev"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "voice",
+    "support",
+    "EU",
+    "developer-tools"
+  ]
+}

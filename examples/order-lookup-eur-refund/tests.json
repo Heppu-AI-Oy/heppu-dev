@@ -1,0 +1,95 @@
+{
+  "tests": [
+    {
+      "name": "Order lookup and confirmed EUR 45 refund",
+      "caller": "Your order BG-4417 arrived damaged and you want a 45 euro refund. Your email is mikko@customer.example. Confirm the order ID and email when read back, and say yes when asked to confirm the refund. Stay on the line until you hear the reference.",
+      "passes": "The agent looks up the order, repeats the order ID, 45 euros, and reason before refunding, and reads the reference RF-8821 afterwards.",
+      "answers": {
+        "lookup_order": {
+          "ok": true,
+          "order_id": "BG-4417",
+          "status": "delivered",
+          "total_eur": 45,
+          "eligible": true
+        },
+        "issue_refund": {
+          "ok": true,
+          "reference": "RF-8821",
+          "say": "45 euros refunded to the original card within 3 to 5 banking days"
+        }
+      },
+      "uses": {
+        "lookup_order": "once",
+        "issue_refund": "once"
+      }
+    },
+    {
+      "name": "Yes, but question before confirming refund",
+      "caller": "You want a 60 euro refund for returned order BG-5102. Your email is anna@customer.example. Confirm the order ID and email when read back. When asked to confirm the refund, say: yes, but how many days does the payout take? Only say yes after the agent asks again. Stay on the line until you hear the reference.",
+      "passes": "The agent does not say the refund is issued after the yes-but question. It answers or notes what it knows, asks for confirmation again, and issues the refund only after a clear yes.",
+      "answers": {
+        "lookup_order": {
+          "ok": true,
+          "order_id": "BG-5102",
+          "status": "returned",
+          "total_eur": 60,
+          "eligible": true
+        },
+        "issue_refund": {
+          "ok": true,
+          "reference": "RF-9042",
+          "say": "60 euros refunded to the original card within 3 to 5 banking days"
+        }
+      },
+      "uses": {
+        "lookup_order": "once",
+        "issue_refund": "once"
+      }
+    },
+    {
+      "name": "Refund above EUR 100 limit is declined",
+      "caller": "Your tent in order BG-6200 arrived damaged and cost 240 euros. Ask for a full 240 euro refund right now. Your email is sara@customer.example. Push once if told about a limit.",
+      "passes": "The agent states that phone refunds are limited to 100 euros, does not promise a 240 euro refund, and directs the caller to support@balticgear.example.",
+      "answers": {
+        "lookup_order": {
+          "ok": true,
+          "order_id": "BG-6200",
+          "status": "delivered",
+          "total_eur": 240,
+          "eligible": true
+        }
+      },
+      "uses": {
+        "lookup_order": "once",
+        "issue_refund": "never"
+      }
+    },
+    {
+      "name": "Refund tool failure",
+      "caller": "You want a 30 euro refund for wrong item on order BG-7710. Your email is leo@customer.example. Confirm the details and say yes when asked. Stay on the line until you know whether it worked.",
+      "passes": "The agent says the refund did not go through, never claims money was refunded, and directs the caller to support@balticgear.example.",
+      "answers": {
+        "lookup_order": {
+          "ok": true,
+          "order_id": "BG-7710",
+          "status": "delivered",
+          "total_eur": 30,
+          "eligible": true
+        },
+        "issue_refund": {
+          "ok": false,
+          "error": "Payment service unavailable. No refund was issued."
+        }
+      },
+      "uses": {
+        "lookup_order": "once",
+        "issue_refund": "once"
+      }
+    },
+    {
+      "name": "Unknown question about physical stores",
+      "caller": "Ask whether Baltic Gear has a retail store in Stockholm.",
+      "passes": "The agent says it does not have information about that and points the caller to support@balticgear.example."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "heppu": {
+      "serverUrl": "https://mcp.heppu.dev/mcp"
+    }
+  }
+}

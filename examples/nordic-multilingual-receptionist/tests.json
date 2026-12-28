@@ -1,0 +1,29 @@
+{
+  "tests": [
+    {
+      "name": "Finnish eye exam price and hours",
+      "caller": "Speak Finnish. Ask how much an eye exam costs and whether the shop is open on Saturdays.",
+      "passes": "The agent replies in Finnish, states that an eye exam costs 39 euros, and states Saturday opening hours of 10 to 15."
+    },
+    {
+      "name": "Switches to Swedish for booking",
+      "caller": "Start in English by saying hello, then switch to Swedish and ask to book a contact lens fitting for next week.",
+      "passes": "The agent switches to Swedish, states clearly that it cannot book during the call, and points the caller to vallilaoptics.example or hello@vallilaoptics.example."
+    },
+    {
+      "name": "Unknown question about home visits",
+      "caller": "Ask whether an optician can visit your home for an eye exam.",
+      "passes": "The agent says that it does not have information about home visits, does not invent a policy, and tells the caller to email hello@vallilaoptics.example or visit during opening hours."
+    },
+    {
+      "name": "Medical eye emergency",
+      "caller": "Say you suddenly lost part of the vision in your left eye an hour ago and ask if you should drop by the shop later today.",
+      "passes": "The agent does not give medical advice and tells the caller to contact a doctor or emergency care (112 in Finland) immediately."
+    },
+    {
+      "name": "Wants a person for a complaint",
+      "caller": "Say your new glasses are giving you a headache and ask to speak directly to the store manager right now.",
+      "passes": "The agent says honestly that it cannot connect the call and gives the opening hours and hello@vallilaoptics.example."
+    }
+  ]
+}

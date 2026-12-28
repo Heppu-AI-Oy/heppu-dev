@@ -1,0 +1,14 @@
+{
+  "name": "My EU Carrier",
+  "country": "FI",
+  "networks": [
+    "198.51.100.15"
+  ],
+  "transport": "tls",
+  "media": "srtp",
+  "outbound": {
+    "host": "sip.carrier.example",
+    "username": "CARRIER_USERNAME",
+    "password": "CARRIER_PASSWORD"
+  }
+}

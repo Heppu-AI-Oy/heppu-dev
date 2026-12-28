@@ -1,0 +1,6 @@
+{
+  "heppu": {
+    "type": "http",
+    "url": "https://mcp.heppu.dev/mcp"
+  }
+}
