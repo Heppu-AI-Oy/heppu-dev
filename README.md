@@ -1,5 +1,8 @@
 # Heppu.dev
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/heppu-ai-oy/heppu-dev)
+[![Heppu Voice MCP connector](https://glama.ai/mcp/connectors/dev.heppu/voice/badges/score.svg)](https://glama.ai/mcp/connectors/dev.heppu/voice)
+
 Plugins, agent skills, MCP configurations, and European starter templates for [Heppu.dev](https://heppu.dev), a voice agent platform built for European businesses and coding assistants.
 
 ## European hosting and defaults
