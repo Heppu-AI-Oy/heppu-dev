@@ -1,0 +1,20 @@
+{
+  "name": "heppu-dev",
+  "version": "1.0.0",
+  "description": "Draft EU voice agents, check missing fields and review browser test timings in Heppu.",
+  "author": {
+    "name": "Heppu.dev",
+    "email": "hello@heppu.dev"
+  },
+  "homepage": "https://studio.heppu.dev/connectors",
+  "repository": "https://github.com/Heppu-AI-Oy/heppu-dev",
+  "license": "Proprietary",
+  "keywords": [
+    "voice",
+    "support",
+    "EU",
+    "developer-tools"
+  ],
+  "logo": "cursor/assets/logo.png",
+  "skills": "./cursor/skills/"
+}
