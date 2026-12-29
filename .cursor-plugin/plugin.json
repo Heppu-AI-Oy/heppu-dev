@@ -8,7 +8,7 @@
   },
   "homepage": "https://studio.heppu.dev/connectors",
   "repository": "https://github.com/Heppu-AI-Oy/heppu-dev",
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": [
     "voice",
     "support",

@@ -140,5 +140,6 @@ See [`examples/`](examples/README.md) for three copy-ready templates:
 
 ## Licenses
 
-- [`skills/customer-agent-prompting/`](skills/customer-agent-prompting/LICENSE.txt) is licensed under MIT No Attribution (MIT-0).
-- Plugin manifests and icons in `claude/`, `cursor/`, `gemini/`, `antigravity/`, and `portable/` are Copyright Heppu AI Oy (Proprietary, as stated in each `plugin.json`).
+- This repository is licensed under the [MIT License](LICENSE).
+- [`skills/customer-agent-prompting/`](skills/customer-agent-prompting/LICENSE.txt) is additionally licensed under MIT No Attribution (MIT-0).
+- Heppu trademarks, logos, and brand assets remain the property of Heppu AI Oy.
